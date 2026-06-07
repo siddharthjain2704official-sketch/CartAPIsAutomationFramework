@@ -11,7 +11,7 @@ import static io.cucumber.junit.platform.engine.Constants.GLUE_PROPERTY_NAME;
 @SelectClasspathResource("Features")
 @ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "stepDefinitions")
 @ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty, json:target/jsonReports/cucumber-reports.json")
-@ConfigurationParameter(key = FILTER_TAGS_PROPERTY_NAME, value = "@deleteOrder")
+@ConfigurationParameter(key = FILTER_TAGS_PROPERTY_NAME, value = "@Regression")
 
 public class RunCucumberTest {
 	
